@@ -33,7 +33,7 @@
   "homepage": "https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper#readme",
   "dependencies": {
     "cors": "^2.8.6",
-    "express": "^5.2.0",
+    "express": "^5.3.0",
     "sqlite3": "^6.0.1"
   },
   "private": true,
@@ -43,8 +43,8 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^9.35.0",
-    "globals": "^17.12.0",
+    "globals": "^17.13.0",
     "prettier": "^3.6.2",
-    "web-ext": "^10.8.0"
+    "web-ext": "^10.7.0"
   }
 }
