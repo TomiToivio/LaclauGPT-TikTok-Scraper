@@ -1,23 +1,15 @@
+## Main-first branch policy (2026-12-07; owner directive)
+
+- `main` is the active development/integration branch. Start each tracked task from current `main` on the shared repository-local branch `issue-<n>`; push and open a reviewed PR targeting `main`. Retarget existing active issue PRs from former development branches when appropriate; preserve their history and review requirements.
+- `develop` and `development` are retired integration branches; preserve history, do not advance or synchronize them. Historical phase/legacy branches remain untouched.
+- Reserve `stable` for a future tested release explicitly approved by Tomi. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
+- Preserve privacy, scientific methodology, TOMI-LOCKED, manuscript ownership, module boundaries, CI and review gates. No force pushes, automatic unreviewed issue merges or branch deletions. This policy supersedes earlier conflicting branch instructions only.
+
 # Agent rules
 
 <!-- PHASE-BRANCH-POLICY:v1 -->
 
-## Mandatory phase-branch policy
+## Historical phase branches
 
-LaclauGPT is developed on persistent phase branches: `phase-0`, `phase-1`, `phase-2`, `phase-3`, and `phase-4`.
-
-**Current active/stable phase: Phase 0.** Therefore `main` must represent the current Phase-0 state and must stay synchronized with `phase-0`.
-
-Before making any issue-driven change, an agent MUST determine the issue's intended phase from explicit issue text, title, labels, milestone, linked plan, or repository documentation. Then:
-
-1. Work from the matching persistent phase branch, e.g. a Phase-1 issue starts from `phase-1`, not `main` and not `phase-0`.
-2. Prefer a short-lived issue branch created from that phase branch and target the pull request back to the same `phase-N` branch.
-3. Never merge later-phase work into `main` while an earlier phase is current.
-4. Phase-0 fixes target `phase-0`. After validation, keep `main` synchronized with `phase-0`.
-5. When the project officially advances phases, synchronize `main` to the newly active phase branch only after explicit human approval.
-6. If an issue has no phase information, treat it as belonging to the current phase unless the roadmap clearly says otherwise. Currently that means `phase-0`.
-7. Do not silently move work between phases.
-8. Preserve all existing TOMI-LOCKED, privacy, runtime-data, scientific-method, and module-boundary rules.
-
-See `docs/PHASE_BRANCHING.md`.
+Former phase-branch instructions and `docs/PHASE_BRANCHING.md` are historical only. Follow the main-first policy above.
 
