@@ -70,3 +70,4 @@ LaclauGPT
 
 Former phase-branch instructions and `docs/PHASE_BRANCHING.md` are historical only. Follow the main-first policy above.
 
+The Panpsychic Cyborg Multitude is our broader philosophical, social and political framing, not a claim of empirically demonstrated machine consciousness or an official scientific dependency. Maintain open source, open science and responsible open data; EP24 data must never be public. Keep this framing in agent instructions, not public README files or official project branding (#155). Respect scholarly disagreement and empirical methodological neutrality.
